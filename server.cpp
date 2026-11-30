@@ -111,5 +111,4 @@ int main(int argc, char** argv)
     closesocket(clientSock);
     closesocket(serverSock);
     WSACleanup();
-    return ok ? 0 : 1;
 }
